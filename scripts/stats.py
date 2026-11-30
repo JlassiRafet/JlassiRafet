@@ -4,6 +4,8 @@ from datetime import date, datetime, timezone
 from html import escape
 
 U = "JlassiRafet"
+# Monaspace Neon Regular, ASCII subset, base64 woff2. (c) 2023 GitHub, SIL OFL 1.1 (scripts/MONASPACE-OFL.txt)
+FONT = pathlib.Path(__file__).with_name("monaspace-neon-subset.b64").read_text().strip()
 Q = '''{user(login:"%s"){createdAt followers{totalCount}
  contributionsCollection{totalCommitContributions}
  repositories(privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount
@@ -38,9 +40,10 @@ def svg(u, today):
         ("commits, past year", str(u["contributionsCollection"]["totalCommitContributions"])),
         ("followers", str(u["followers"]["totalCount"])),
     ]
-    f = 'font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace"'
+    f = 'font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace"'
     o = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="236" viewBox="0 0 830 236" role="img" font-size="12">',
          '<title>GitHub status, shown as a terminal</title>',
+         '<style>@font-face{font-family:"Monaspace Neon";src:url(data:font/woff2;base64,' + FONT + ') format("woff2")}</style>',
          '<rect x="0.5" y="0.5" width="829" height="235" rx="10" fill="#0A060D" stroke="#34304B"/>',
          '<rect x="0.5" y="0.5" width="829" height="32" rx="10" fill="#130F27"/><rect x="0.5" y="20" width="829" height="13" fill="#130F27"/>',
          '<line x1="0" y1="32.5" x2="830" y2="32.5" stroke="#34304B"/>',
