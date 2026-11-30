@@ -41,15 +41,15 @@ def svg(u, today):
     f = 'font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace"'
     o = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="124" viewBox="0 0 830 124" role="img">',
          '<title>GitHub status</title>',
-         '<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#13101c" stroke="#2B2A4E"/>',
-         f'<text x="24" y="28" fill="#6fb3b5" {f} font-size="11" letter-spacing="3">STATUS</text>',
-         f'<text x="806" y="28" fill="#5d5878" {f} font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>']
+         '<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#130F27" stroke="#34304B"/>',
+         f'<text x="24" y="28" fill="#5B9D9D" {f} font-size="11" letter-spacing="3">STATUS</text>',
+         f'<text x="806" y="28" fill="#554E6C" {f} font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>']
     for i, (v, l) in enumerate(cells):
         x = 24 + i * 156
         o.append(f'<text x="{x}" y="64" fill="#C6CDD6" {f} font-size="18" font-weight="600">{escape(v)}</text>')
-        o.append(f'<text x="{x}" y="82" fill="#7a7596" {f} font-size="11">{escape(l)}</text>')
+        o.append(f'<text x="{x}" y="82" fill="#75718B" {f} font-size="11">{escape(l)}</text>')
     langline = "  \u00b7  ".join(f"{k} {round(100 * v / tot)}%" for k, v in top)
-    o.append(f'<text x="24" y="106" fill="#7a7596" {f} font-size="11" xml:space="preserve">{escape(langline)}</text>')
+    o.append(f'<text x="24" y="106" fill="#75718B" {f} font-size="11" xml:space="preserve">{escape(langline)}</text>')
     o.append("</svg>\n")
     return "\n".join(o)
 

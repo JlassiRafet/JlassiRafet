@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="124" viewBox="0 0 830 124" role="img">
 <title>GitHub status</title>
-<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#13101c" stroke="#2B2A4E"/>
-<text x="24" y="28" fill="#6fb3b5" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" letter-spacing="3">STATUS</text>
-<text x="806" y="28" fill="#5d5878" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>
+<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#130F27" stroke="#34304B"/>
+<text x="24" y="28" fill="#5B9D9D" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" letter-spacing="3">STATUS</text>
+<text x="806" y="28" fill="#554E6C" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>
 <text x="24" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">1y 2m 17d</text>
-<text x="24" y="82" fill="#7a7596" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">uptime</text>
+<text x="24" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">uptime</text>
 <text x="180" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">2</text>
-<text x="180" y="82" fill="#7a7596" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">public repos</text>
+<text x="180" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">public repos</text>
 <text x="336" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">4</text>
-<text x="336" y="82" fill="#7a7596" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">stars</text>
-<text x="492" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">88</text>
-<text x="492" y="82" fill="#7a7596" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">commits, past year</text>
+<text x="336" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">stars</text>
+<text x="492" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">89</text>
+<text x="492" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">commits, past year</text>
 <text x="648" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">2</text>
-<text x="648" y="82" fill="#7a7596" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">followers</text>
-<text x="24" y="106" fill="#7a7596" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" xml:space="preserve">Rust 86%  ·  Python 4%  ·  HTML 3%  ·  Shell 3%  ·  JavaScript 2%</text>
+<text x="648" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">followers</text>
+<text x="24" y="106" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" xml:space="preserve">Rust 87%  ·  Python 4%  ·  HTML 3%  ·  Shell 2%  ·  JavaScript 2%</text>
 </svg>
