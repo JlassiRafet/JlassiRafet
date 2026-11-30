@@ -32,24 +32,38 @@ def svg(u, today):
             langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
     tot = sum(langs.values()) or 1
     top = sorted(langs.items(), key=lambda kv: -kv[1])[:5]
-    cells = [
-        (f"{y}y {m}m {d}d", "uptime"), (str(u["repositories"]["totalCount"]), "public repos"),
-        (str(sum(r["stargazerCount"] for r in repos)), "stars"),
-        (str(u["contributionsCollection"]["totalCommitContributions"]), "commits, past year"),
-        (str(u["followers"]["totalCount"]), "followers"),
+    rows = [
+        ("uptime", f"{y}y {m}m {d}d"), ("public repos", str(u["repositories"]["totalCount"])),
+        ("stars", str(sum(r["stargazerCount"] for r in repos))),
+        ("commits, past year", str(u["contributionsCollection"]["totalCommitContributions"])),
+        ("followers", str(u["followers"]["totalCount"])),
     ]
     f = 'font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace"'
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="124" viewBox="0 0 830 124" role="img">',
-         '<title>GitHub status</title>',
-         '<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#130F27" stroke="#34304B"/>',
-         f'<text x="24" y="28" fill="#5B9D9D" {f} font-size="11" letter-spacing="3">STATUS</text>',
-         f'<text x="806" y="28" fill="#554E6C" {f} font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>']
-    for i, (v, l) in enumerate(cells):
-        x = 24 + i * 156
-        o.append(f'<text x="{x}" y="64" fill="#C6CDD6" {f} font-size="18" font-weight="600">{escape(v)}</text>')
-        o.append(f'<text x="{x}" y="82" fill="#75718B" {f} font-size="11">{escape(l)}</text>')
-    langline = "  \u00b7  ".join(f"{k} {round(100 * v / tot)}%" for k, v in top)
-    o.append(f'<text x="24" y="106" fill="#75718B" {f} font-size="11" xml:space="preserve">{escape(langline)}</text>')
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="236" viewBox="0 0 830 236" role="img" font-size="12">',
+         '<title>GitHub status, shown as a terminal</title>',
+         '<rect x="0.5" y="0.5" width="829" height="235" rx="10" fill="#0A060D" stroke="#34304B"/>',
+         '<rect x="0.5" y="0.5" width="829" height="32" rx="10" fill="#130F27"/><rect x="0.5" y="20" width="829" height="13" fill="#130F27"/>',
+         '<line x1="0" y1="32.5" x2="830" y2="32.5" stroke="#34304B"/>',
+         '<circle cx="22" cy="16.5" r="5" fill="#B6664F" opacity=".85"/><circle cx="40" cy="16.5" r="5" fill="#BFA065" opacity=".85"/><circle cx="58" cy="16.5" r="5" fill="#5B9D9D" opacity=".85"/>',
+         f'<text x="415" y="20.5" fill="#75718B" {f} font-size="11" text-anchor="middle">rafet@github: ~/status</text>',
+         f'<text x="24" y="58" {f} xml:space="preserve"><tspan fill="#5B9D9D">$</tspan><tspan fill="#C6CDD6"> status --public</tspan></text>',
+         f'<text x="24" y="84" fill="#BFA065" {f} font-size="11" letter-spacing="2">ACCOUNT</text><line x1="100" y1="80.5" x2="395" y2="80.5" stroke="#34304B"/>',
+         f'<text x="440" y="84" fill="#BFA065" {f} font-size="11" letter-spacing="2">LANGUAGES</text><line x1="530" y1="80.5" x2="806" y2="80.5" stroke="#34304B"/>']
+    for i, (k, v) in enumerate(rows):
+        yy = 108 + i * 22
+        o.append(f'<text x="24" y="{yy}" fill="#75718B" {f}>{escape(k)}</text>')
+        o.append(f'<line x1="172" y1="{yy - 3}" x2="{395 - 8 - 8 * len(v)}" y2="{yy - 3}" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>')
+        o.append(f'<text x="395" y="{yy}" fill="#C6CDD6" {f} text-anchor="end">{escape(v)}</text>')
+    for i, (k, v) in enumerate(top):
+        yy = 108 + i * 22
+        pct = round(100 * v / tot)
+        n = max(1, round(pct / 5))
+        o.append(f'<text x="440" y="{yy}" fill="#C6CDD6" {f}>{escape(k)}</text>')
+        for c in range(20):
+            o.append(f'<rect x="{530 + c * 11}" y="{yy - 10}" width="8" height="11" rx="1.5" fill="{"#5B9D9D" if c < n else "#1c1730"}"/>')
+        o.append(f'<text x="806" y="{yy}" fill="#75718B" {f} text-anchor="end">{pct}%</text>')
+    o.append(f'<text x="24" y="224" {f}><tspan fill="#5B9D9D">$</tspan></text><rect x="38" y="213" width="7" height="13" fill="#C6CDD6" opacity=".75"/>')
+    o.append(f'<text x="806" y="224" fill="#554E6C" {f} font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>')
     o.append("</svg>\n")
     return "\n".join(o)
 

@@ -1,17 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="124" viewBox="0 0 830 124" role="img">
-<title>GitHub status</title>
-<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#130F27" stroke="#34304B"/>
-<text x="24" y="28" fill="#5B9D9D" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" letter-spacing="3">STATUS</text>
-<text x="806" y="28" fill="#554E6C" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>
-<text x="24" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">1y 2m 17d</text>
-<text x="24" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">uptime</text>
-<text x="180" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">2</text>
-<text x="180" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">public repos</text>
-<text x="336" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">4</text>
-<text x="336" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">stars</text>
-<text x="492" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">89</text>
-<text x="492" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">commits, past year</text>
-<text x="648" y="64" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="18" font-weight="600">2</text>
-<text x="648" y="82" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11">followers</text>
-<text x="24" y="106" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" xml:space="preserve">Rust 87%  ·  Python 4%  ·  HTML 3%  ·  Shell 2%  ·  JavaScript 2%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="236" viewBox="0 0 830 236" role="img" font-size="12">
+<title>GitHub status, shown as a terminal</title>
+<rect x="0.5" y="0.5" width="829" height="235" rx="10" fill="#0A060D" stroke="#34304B"/>
+<rect x="0.5" y="0.5" width="829" height="32" rx="10" fill="#130F27"/><rect x="0.5" y="20" width="829" height="13" fill="#130F27"/>
+<line x1="0" y1="32.5" x2="830" y2="32.5" stroke="#34304B"/>
+<circle cx="22" cy="16.5" r="5" fill="#B6664F" opacity=".85"/><circle cx="40" cy="16.5" r="5" fill="#BFA065" opacity=".85"/><circle cx="58" cy="16.5" r="5" fill="#5B9D9D" opacity=".85"/>
+<text x="415" y="20.5" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" text-anchor="middle">rafet@github: ~/status</text>
+<text x="24" y="58" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" xml:space="preserve"><tspan fill="#5B9D9D">$</tspan><tspan fill="#C6CDD6"> status --public</tspan></text>
+<text x="24" y="84" fill="#BFA065" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" letter-spacing="2">ACCOUNT</text><line x1="100" y1="80.5" x2="395" y2="80.5" stroke="#34304B"/>
+<text x="440" y="84" fill="#BFA065" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" letter-spacing="2">LANGUAGES</text><line x1="530" y1="80.5" x2="806" y2="80.5" stroke="#34304B"/>
+<text x="24" y="108" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">uptime</text>
+<line x1="172" y1="105" x2="315" y2="105" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text x="395" y="108" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">1y 2m 17d</text>
+<text x="24" y="130" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">public repos</text>
+<line x1="172" y1="127" x2="379" y2="127" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text x="395" y="130" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">2</text>
+<text x="24" y="152" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">stars</text>
+<line x1="172" y1="149" x2="379" y2="149" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text x="395" y="152" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">4</text>
+<text x="24" y="174" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">commits, past year</text>
+<line x1="172" y1="171" x2="371" y2="171" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text x="395" y="174" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">89</text>
+<text x="24" y="196" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">followers</text>
+<line x1="172" y1="193" x2="379" y2="193" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text x="395" y="196" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">2</text>
+<text x="440" y="108" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">Rust</text>
+<rect x="530" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="541" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="552" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="563" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="574" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="585" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="596" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="607" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="618" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="629" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="640" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="651" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="662" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="673" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="684" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="695" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="706" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="717" y="98" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="728" y="98" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="739" y="98" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<text x="806" y="108" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">87%</text>
+<text x="440" y="130" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">Python</text>
+<rect x="530" y="120" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="541" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="552" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="563" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="574" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="585" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="596" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="607" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="618" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="629" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="640" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="651" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="662" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="673" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="684" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="695" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="706" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="717" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="728" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="739" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<text x="806" y="130" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">4%</text>
+<text x="440" y="152" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">HTML</text>
+<rect x="530" y="142" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="541" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="552" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="563" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="574" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="585" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="596" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="607" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="618" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="629" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="640" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="651" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="662" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="673" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="684" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="695" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="706" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="717" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="728" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="739" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<text x="806" y="152" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">3%</text>
+<text x="440" y="174" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">Shell</text>
+<rect x="530" y="164" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="541" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="552" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="563" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="574" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="585" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="596" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="607" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="618" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="629" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="640" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="651" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="662" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="673" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="684" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="695" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="706" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="717" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="728" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="739" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<text x="806" y="174" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">2%</text>
+<text x="440" y="196" fill="#C6CDD6" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace">JavaScript</text>
+<rect x="530" y="186" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
+<rect x="541" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="552" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="563" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="574" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="585" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="596" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="607" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="618" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="629" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="640" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="651" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="662" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="673" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="684" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="695" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="706" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="717" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="728" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="739" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<text x="806" y="196" fill="#75718B" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" text-anchor="end">2%</text>
+<text x="24" y="224" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace"><tspan fill="#5B9D9D">$</tspan></text><rect x="38" y="213" width="7" height="13" fill="#C6CDD6" opacity=".75"/>
+<text x="806" y="224" fill="#554E6C" font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace" font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>
 </svg>
