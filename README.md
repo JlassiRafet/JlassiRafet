@@ -2,7 +2,7 @@
 
 # Rafet Jlassi
 
-Agentic engineering: I build software with AI coding agents, and the tooling that keeps them accountable. A builder agent writes, a reviewer agent checks, and your own tests decide when the work is done. I write Rust, mostly. IGRIS is open source, and I'm looking to contribute to other open-source developer tools and to work with people on the same problems.
+Agentic engineer. I let AI agents write the code, then make them show receipts: passing tests, cited sources, zero "trust me". Rust and Linux by default, open source where I can. Always up for contributing to developer tools.
 
 <a href="https://github.com/JlassiRafet"><img src="./assets/btn-github.svg" alt="GitHub" height="36"></a>
 <a href="https://www.linkedin.com/in/rafet-jlassi-b89361453/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
