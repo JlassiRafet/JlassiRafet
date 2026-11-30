@@ -2,7 +2,10 @@
 
 # Rafet Jlassi
 
-Software engineering student at MUST University, Tunis. I write Rust and Python, and I build developer tools around LLM coding agents.
+Software engineer working in agentic engineering. My AI agents write the code, my tests decide if it ships, and I read every diff like I don't trust it, because I don't. Rust, Linux, pro open source, and looking for the next project worth a patch.
+
+<a href="https://github.com/JlassiRafet"><img src="./assets/btn-github.svg" alt="GitHub" height="36"></a>
+<a href="https://www.linkedin.com/in/rafet-jlassi-b89361453/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
 
 ## Projects
 
@@ -18,8 +21,16 @@ An open-source IDE for building Apple-platform apps from Windows and Linux, with
 
 ## Stack
 
-Rust · Python · Shell · Linux · Git · GitHub Actions
+<img src="./assets/rust.svg" alt="Rust" title="Rust" height="44"> <img src="./assets/python.svg" alt="Python" title="Python" height="44"> <img src="./assets/linux.svg" alt="Linux" title="Linux" height="44"> <img src="./assets/gnubash.svg" alt="Shell" title="Shell (Bash)" height="44"> <img src="./assets/github.svg" alt="Git and GitHub" title="Git and GitHub" height="44">
 
-## Contact
+## Status
 
-[LinkedIn](https://www.linkedin.com/in/rafet-jlassi-b89361453/)
+Public data only, refreshed every 6 hours.
+
+<!--STATS:START-->
+| Uptime | Public repos | Stars | Commits, past year | Followers |
+|:--:|:--:|:--:|:--:|:--:|
+| 1 year, 2 months, 17 days | 2 | 4 | 87 | 1 |
+
+Top languages: Rust 86% · Python 4% · HTML 3% · Shell 3% · JavaScript 2%
+<!--STATS:END-->
