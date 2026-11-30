@@ -25,12 +25,4 @@ An open-source IDE for building Apple-platform apps from Windows and Linux, with
 
 ## Status
 
-Public data only, refreshed every 6 hours.
-
-<!--STATS:START-->
-| Uptime | Public repos | Stars | Commits, past year | Followers |
-|:--:|:--:|:--:|:--:|:--:|
-| 1 year, 2 months, 17 days | 2 | 4 | 88 | 2 |
-
-Top languages: Rust 86% · Python 4% · HTML 3% · Shell 3% · JavaScript 2%
-<!--STATS:END-->
+<img src="./assets/status.svg" alt="GitHub status: uptime, public repos, stars, commits in the past year, followers and top languages" width="100%">
