@@ -7,8 +7,6 @@ Software engineer working in agentic engineering. My AI agents write the code, m
 <a href="https://github.com/JlassiRafet"><img src="./assets/btn-github.svg" alt="GitHub" height="36"></a>
 <a href="https://www.linkedin.com/in/rafet-jlassi-b89361453/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
 
-<img src="./assets/divider.svg" alt="" width="100%" height="4">
-
 ## Projects
 
 ### IGRIS
@@ -24,8 +22,6 @@ An open-source IDE for building Apple-platform apps from Windows and Linux, with
 ## Stack
 
 <img src="./assets/rust.svg" alt="Rust" title="Rust" height="44"> <img src="./assets/python.svg" alt="Python" title="Python" height="44"> <img src="./assets/linux.svg" alt="Linux" title="Linux" height="44"> <img src="./assets/gnubash.svg" alt="Shell" title="Shell (Bash)" height="44"> <img src="./assets/github.svg" alt="Git and GitHub" title="Git and GitHub" height="44">
-
-<img src="./assets/divider.svg" alt="" width="100%" height="4">
 
 ## Status
 

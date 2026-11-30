@@ -8,7 +8,6 @@ Q = '''{user(login:"%s"){createdAt followers{totalCount}
  contributionsCollection{totalCommitContributions}
  repositories(privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount
   languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}}}}''' % U
-COLORS = ["#E0558F", "#5AC0C3", "#F2A24B", "#9A8FD8", "#C6CDD6"]  # banner palette
 
 
 def add_months(a, n):
@@ -40,26 +39,17 @@ def svg(u, today):
         (str(u["followers"]["totalCount"]), "followers"),
     ]
     f = 'font-family="JetBrains Mono,Fira Code,Menlo,Consolas,monospace"'
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="830" height="176" viewBox="0 0 830 176" role="img">',
-         '<title>GitHub status</title><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1">'
-         '<stop offset="0" stop-color="#1b1433"/><stop offset="1" stop-color="#100B14"/></linearGradient></defs>',
-         '<rect x="0.5" y="0.5" width="829" height="175" rx="12" fill="url(#b)" stroke="#2B2A4E"/>',
-         f'<text x="24" y="30" fill="#5AC0C3" {f} font-size="11" letter-spacing="3">STATUS</text>',
-         f'<text x="806" y="30" fill="#6f6a8a" {f} font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>']
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" width="830" height="124" viewBox="0 0 830 124" role="img">',
+         '<title>GitHub status</title>',
+         '<rect x="0.5" y="0.5" width="829" height="123" rx="10" fill="#13101c" stroke="#2B2A4E"/>',
+         f'<text x="24" y="28" fill="#6fb3b5" {f} font-size="11" letter-spacing="3">STATUS</text>',
+         f'<text x="806" y="28" fill="#5d5878" {f} font-size="11" text-anchor="end">public GitHub data, updated every 6 hours</text>']
     for i, (v, l) in enumerate(cells):
         x = 24 + i * 156
-        o.append(f'<text x="{x}" y="76" fill="{COLORS[i]}" {f} font-size="22" font-weight="700">{escape(v)}</text>')
-        o.append(f'<text x="{x}" y="96" fill="#8f8aa8" {f} font-size="11">{escape(l)}</text>')
-    x = 24.0
-    for i, (_, v) in enumerate(top):
-        w = max(v / tot * 782, 3)
-        o.append(f'<rect x="{x:.1f}" y="118" width="{w:.1f}" height="8" fill="{COLORS[i]}"/>')
-        x += w
-    o.append('<rect x="24" y="118" width="782" height="8" rx="4" fill="none" stroke="#100B14" stroke-width="3"/>')
-    for i, (k, v) in enumerate(top):
-        lx = 24 + i * 156
-        o.append(f'<circle cx="{lx + 4}" cy="150" r="4" fill="{COLORS[i]}"/>')
-        o.append(f'<text x="{lx + 14}" y="154" fill="#C6CDD6" {f} font-size="11">{escape(k)} {round(100 * v / tot)}%</text>')
+        o.append(f'<text x="{x}" y="64" fill="#C6CDD6" {f} font-size="18" font-weight="600">{escape(v)}</text>')
+        o.append(f'<text x="{x}" y="82" fill="#7a7596" {f} font-size="11">{escape(l)}</text>')
+    langline = "  \u00b7  ".join(f"{k} {round(100 * v / tot)}%" for k, v in top)
+    o.append(f'<text x="24" y="106" fill="#7a7596" {f} font-size="11" xml:space="preserve">{escape(langline)}</text>')
     o.append("</svg>\n")
     return "\n".join(o)
 
