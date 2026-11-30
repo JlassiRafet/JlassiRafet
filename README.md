@@ -2,7 +2,7 @@
 
 # Rafet Jlassi
 
-Agentic engineer. I let AI agents write the code, then make them show receipts: passing tests, cited sources, zero "trust me". Rust and Linux by default, open source where I can. Always up for contributing to developer tools.
+Software engineer working in agentic engineering. My AI agents write the code, my tests decide if it ships, and I read every diff like I don't trust it, because I don't. Rust, Linux, pro open source, and looking for the next project worth a patch.
 
 <a href="https://github.com/JlassiRafet"><img src="./assets/btn-github.svg" alt="GitHub" height="36"></a>
 <a href="https://www.linkedin.com/in/rafet-jlassi-b89361453/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
