@@ -11,7 +11,7 @@
 <text x="440" y="84" fill="#BFA065" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" font-size="11" letter-spacing="2">LANGUAGES</text><line x1="530" y1="80.5" x2="806" y2="80.5" stroke="#34304B"/>
 <text x="24" y="108" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">uptime</text>
 <line x1="172" y1="105" x2="315" y2="105" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="395" y="108" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">1y 2m 17d</text>
+<text x="395" y="108" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">1y 2m 18d</text>
 <text x="24" y="130" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">public repos</text>
 <line x1="172" y1="127" x2="379" y2="127" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="395" y="130" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">2</text>
@@ -20,7 +20,7 @@
 <text x="395" y="152" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">4</text>
 <text x="24" y="174" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">commits, past year</text>
 <line x1="172" y1="171" x2="371" y2="171" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="395" y="174" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">90</text>
+<text x="395" y="174" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">94</text>
 <text x="24" y="196" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">followers</text>
 <line x1="172" y1="193" x2="379" y2="193" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="395" y="196" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">2</text>
@@ -42,10 +42,10 @@
 <rect x="684" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="695" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="706" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
-<rect x="717" y="98" width="8" height="11" rx="1.5" fill="#1c1730"/>
+<rect x="717" y="98" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="728" y="98" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="739" y="98" width="8" height="11" rx="1.5" fill="#1c1730"/>
-<text x="806" y="108" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">87%</text>
+<text x="806" y="108" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">88%</text>
 <text x="440" y="130" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">Python</text>
 <rect x="530" y="120" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="541" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
@@ -67,8 +67,8 @@
 <rect x="717" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="728" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="739" y="120" width="8" height="11" rx="1.5" fill="#1c1730"/>
-<text x="806" y="130" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">4%</text>
-<text x="440" y="152" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">HTML</text>
+<text x="806" y="130" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">3%</text>
+<text x="440" y="152" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">Shell</text>
 <rect x="530" y="142" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="541" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="552" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
@@ -90,7 +90,7 @@
 <rect x="728" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="739" y="142" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <text x="806" y="152" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">3%</text>
-<text x="440" y="174" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">Shell</text>
+<text x="440" y="174" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">HTML</text>
 <rect x="530" y="164" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="541" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="552" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
@@ -111,7 +111,7 @@
 <rect x="717" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="728" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="739" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
-<text x="806" y="174" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">2%</text>
+<text x="806" y="174" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">3%</text>
 <text x="440" y="196" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">JavaScript</text>
 <rect x="530" y="186" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="541" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
