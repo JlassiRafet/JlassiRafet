@@ -19,6 +19,10 @@ A terminal app that sets up AI coding agents on your machine. One agent builds, 
 
 An open-source IDE for building Apple-platform apps from Windows and Linux, without a Mac. It starts with iOS, and the long-term goal is the other Apple platforms. Its engine, xcodium-core, already builds, signs and installs an app on a real iPhone from both systems. XCodium is independent and not affiliated with Apple. The repositories are private for now.
 
+## Support
+
+If my open-source work helps you, you can [buy me a coffee](https://www.buymeacoffee.com/JoyBoy).
+
 ## Stack
 
 <img src="./assets/rust.svg" alt="Rust" title="Rust" height="44"> <img src="./assets/python.svg" alt="Python" title="Python" height="44"> <img src="./assets/linux.svg" alt="Linux" title="Linux" height="44"> <img src="./assets/gnubash.svg" alt="Shell" title="Shell (Bash)" height="44"> <img src="./assets/github.svg" alt="Git and GitHub" title="Git and GitHub" height="44">
