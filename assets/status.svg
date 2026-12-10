@@ -20,7 +20,7 @@
 <text x="395" y="152" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">6</text>
 <text x="24" y="174" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">commits, past year</text>
 <line x1="172" y1="171" x2="363" y2="171" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
-<text x="395" y="174" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">191</text>
+<text x="395" y="174" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">202</text>
 <text x="24" y="196" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">followers</text>
 <line x1="172" y1="193" x2="379" y2="193" stroke="#34304B" stroke-dasharray="1 4" stroke-linecap="round"/>
 <text x="395" y="196" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">3</text>
@@ -111,7 +111,7 @@
 <rect x="717" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="728" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
 <rect x="739" y="164" width="8" height="11" rx="1.5" fill="#1c1730"/>
-<text x="806" y="174" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">2%</text>
+<text x="806" y="174" fill="#75718B" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace" text-anchor="end">1%</text>
 <text x="440" y="196" fill="#C6CDD6" font-family="Monaspace Neon,JetBrains Mono,Menlo,Consolas,monospace">JavaScript</text>
 <rect x="530" y="186" width="8" height="11" rx="1.5" fill="#5B9D9D"/>
 <rect x="541" y="186" width="8" height="11" rx="1.5" fill="#1c1730"/>
